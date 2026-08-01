@@ -263,7 +263,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 counterElements.forEach(counter => {
                     const target = parseInt(counter.dataset.value);
                     // Adjust duration based on the size of the number
-                    let duration = target > 1000 ? 1500 : target > 100 ? 1000 : 800;
+                    let duration = target > 1000 ? 1500 : target > 100 ? 1000 : 150;
                     let start = 0;
                     let increment = target / (duration / 16);
                     
