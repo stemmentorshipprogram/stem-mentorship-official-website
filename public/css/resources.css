@@ -56,6 +56,24 @@
     font-size: 18px;
   }
 }
+
+@media (max-width: 480px) {
+  .section-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .section-header p {
+    font-size: 0.95rem;
+  }
+
+  .card-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .card-content p {
+    font-size: 0.9rem;
+  }
+}
 /* Resources Content */
 .resources-content {
   margin: 40px 0;

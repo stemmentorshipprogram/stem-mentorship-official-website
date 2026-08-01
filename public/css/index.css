@@ -17,3 +17,20 @@
   transform: translateY(-5px);
   box-shadow: var(--shadow-lg);
 }
+
+@media (max-width: 768px) {
+  .home-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .home-stats-grid .stat-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-stats-grid .stat-card {
+    padding: 1rem;
+  }
+}
